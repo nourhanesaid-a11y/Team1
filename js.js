@@ -25,7 +25,7 @@ function calculateMarks() {
 
     modules.forEach(m => {
    
-        const moyenne = (m.td + m.exam) / 2;
+        const moyenne = (m.td * 0.4) + (m.exam * 0.6);
         const status = moyenne >= 10 ? "PASSED" : "FAILED";
         const statusClass = moyenne >= 10 ? "passed-bg" : "failed-bg";
 
@@ -60,4 +60,5 @@ window.onload = calculateMarks;
 function toggleSidebar() {
     document.getElementById("mySidebar").classList.toggle("collapsed");
     document.getElementById("main").classList.toggle("expanded");
+
 }
