@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progres Dashboard - Douaa</title>
+    <link rel="stylesheet" href="academicmarks.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar collapsed" id="mySidebar">
+            <div class="logo">
+                <img src="logo.progress.jpg" alt="PROGRES Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="Timetable.html"><i class="fas fa-calendar-alt"></i> Timetable</a></li>
+                    <li><a href="assessment.html"><i class="fas fa-edit"></i> Assessment</a></li>
+                    <li><a href="academicmarks.html"><i class="fas fa-graduation-cap"></i> Academic Marks</a></li>
+                    <li><a href="groups.html"><i class="fas fa-users"></i> Group and section</a></li>
+                    <li><a href="debts.html"><i class="fas fa-calculator"></i> Debts</a></li>
+                    <li><a href="exams.html"><i class="fas fa-calendar-check"></i> Exam schedule</a></li>
+                    <li><a href="discharge.html"><i class="fas fa-file-alt"></i> Discharge</a></li>
+                    <li><a href="adminndfinancial.html"><i class="fas fa-university"></i> Administrative & Financial</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="main-content expanded" id="main">
+            <header class="top-nav">
+                <div class="left-section">
+                    <div class="menu-toggle" onclick="toggleSidebar()">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                    <div class="nav-links">
+                        <a href="#">About us</a>
+                        <a href="#">News</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+
+                <div class="profile-dropdown-container">
+                    <div class="user-profile">
+                        <img src="douaa.jpg" alt="Douaa">
+                        <div class="user-info">
+                            <span class="name">DOUAA SEFIRI</span>
+                            <span class="role">STUDENT</span>
+                        </div>
+                        <i class="fas fa-chevron-down"></i>
+
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="#"><i class="fas fa-user"></i> Profile</a>
+                        <a href="#"><i class="fas fa-id-card"></i> Your card</a>
+                        <a href="#"><i class="fas fa-language"></i> Language</a>
+                        <hr>
+                        <a href="#" class="logout"><i class="fas fa-sign-out-alt"></i> Log out</a>
+                    </div>
+                </div>
+            </header>
+          <div class="content-wrapper">
+              <div class="header-centered">
+                 <h1 class="page-title">Academic marks</h1>
+                   <div class="filters">
+                       <div class="filtersl">
+                         <label>Semester</label>
+                           <select><option>2025/2026 S2</option>
+                             <option>2025/2026 S1</option>
+                          </select>
+
+                         <label>Current Year</label>
+                          <select><option>L1 informatique</option></select>
+                        </div>   
+                   </div>
+              </div>
+
+              <div class="table-container">
+                  <table id="marksTable">
+                      <thead>
+                          <tr>
+                              <th>Module name</th>
+                             <th>Coefficient</th>
+                             <th>Credit</th>
+                             <th>Note Td</th>
+                             <th>Note examen</th>
+                             <th>Moyenne</th>
+                             <th>status</th>
+                          </tr>
+                      </thead>
+                        <tbody id="tableBody">
+                        </tbody>
+                  </table>
+             </div>
+
+              <div class="final-result-container">
+                 <div class="final-card">
+                     <div class="final-text">Moyenne s2: <span id="generalAverage">--</span></div>
+                     <div id="generalStatus" class="status-badge">--</div>
+                 </div>
+             </div>
+          </div>
+        </div>
+    </div>    
+  <script src="js.js"></script>
+</body>
+</html>

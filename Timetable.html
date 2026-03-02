@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progres - Timetable</title>
+    <link rel="stylesheet" href="timetable.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar collapsed" id="mySidebar">
+            <div class="logo">
+                <img src="logo.progress.jpg" alt="PROGRES Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="Timetable.html"><i class="fas fa-calendar-alt"></i> Timetable</a></li>
+                    <li><a href="assessment.html"><i class="fas fa-edit"></i> Assessment</a></li>
+                    <li><a href="academicmarks.html"><i class="fas fa-graduation-cap"></i> Academic Marks</a></li>
+                    <li><a href="groups.html"><i class="fas fa-users"></i> Group and section</a></li>
+                    <li><a href="debts.html"><i class="fas fa-calculator"></i> Debts</a></li>
+                    <li><a href="exams.html"><i class="fas fa-calendar-check"></i> Exam schedule</a></li>
+                    <li><a href="discharge.html"><i class="fas fa-file-alt"></i> Discharge</a></li>
+                    <li><a href="adminndfinancial.html"><i class="fas fa-university"></i> Administrative & Financial</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="main-content expanded" id="main">
+            <header class="top-nav">
+                <div class="left-section">
+                    <div class="menu-toggle" onclick="toggleSidebar()">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                    <div class="nav-links">
+                        <a href="#">About us</a>
+                        <a href="#">News</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+
+                <div class="profile-dropdown-container">
+                    <div class="user-profile">
+                        <img src="douaa.jpg" alt="Douaa">
+                        <div class="user-info">
+                            <span class="name">DOUAA SEFIRI</span>
+                            <span class="role">STUDENT</span>
+                        </div>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="dropdown-menu">
+                        <a href="#"><i class="fas fa-user"></i> Profile</a>
+                        <a href="#"><i class="fas fa-id-card"></i> Your card</a>
+                        <a href="#"><i class="fas fa-language"></i> Language</a>
+                        <hr>
+                        <a href="#" class="logout"><i class="fas fa-sign-out-alt"></i> Log out</a>
+                    </div>
+                </div>
+            </header>
+
+            <div class="timetable-body">
+                <div class="info-sidebar">
+                    <div class="info-card blue-gradient">
+                        <h3>Assessment</h3>
+                        <p>You missed 3 classes this week</p>
+                    </div>
+                    <div class="info-card blue-gradient tall-info">
+                        <h3>Upcoming events</h3>
+                        <p>CALCULUS 2 test: feb 24th</p>
+                        <p>ALGEBRA 2 exam: march 1st</p>
+                    </div>
+                </div>
+
+              <div class="grid-wrapper">
+    <div class="timetable-grid">
+        <div class="timezone-label"></div>
+        <div class="day-header">SUN<br><span>21</span></div>
+        <div class="day-header">MON<br><span>22</span></div>
+        <div class="day-header">TUE<br><span>23</span></div>
+        <div class="day-header">WED<br><span>24</span></div>
+        <div class="day-header">THU<br><span>25</span></div>
+        <div class="day-header">SAT<br><span>27</span></div>
+        <div class="timezone-label"><br></div>
+
+        <div class="time-label">8 AM</div>
+        <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+        <div class="time-label">8 AM</div>
+
+        <div class="time-label">9:30 AM</div>
+        <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+        <div class="time-label">9:30AM</div>
+
+        <div class="time-label">11:05AM</div>
+        <div class="slot"></div><div class="slot"></div>
+        <div class="slot-event green">9:30 AM | LECTURE<br>CALCULUS2 | AMPHI120<br>Ms.Boughasma</div>
+        <div class="slot"></div>
+        <div class="slot-event green">9:30 AM | LECTURE<br>PHYSIC2 | AMPHI108<br>S.MEGHANI</div>
+        <div class="slot"></div>
+        <div class="time-label">9:30 AM</div>
+
+        <div class="time-label">9:30 AM</div>
+        <div class="slot"></div><div class="slot"></div><div class="slot"></div>
+        <div class="slot-event purple">11:05 AM | TD<br>ALGEBRA2 | S116</div>
+        <div class="slot"></div>
+        <div class="slot-event purple-light">11:05 AM</div>
+        <div class="time-label">11:05 AM</div>
+
+        <div class="time-label">11:05 AM</div>
+        <div class="slot-event purple-light">11:05AM | TD</div>
+        <div class="slot"></div><div class="slot"></div>
+        <div class="slot-event purple-light">11:05 AM | TD</div>
+        <div class="slot"></div><div class="slot"></div>
+        <div class="time-label">11:05 AM</div>
+
+        <div class="time-label">12:45PM</div>
+        <div class="slot"></div>
+        <div class="slot-event blue-light">12:45 PM</div>
+        <div class="slot"></div><div class="slot"></div>
+        <div class="slot-event blue-light">12:45 PM</div>
+        <div class="slot"></div>
+        <div class="time-label">12:45 PM</div>
+
+        <div class="time-label">2:20 PM</div>
+        <div class="slot"></div>
+        <div class="slot-event orange">2:20 PM</div>
+        <div class="slot-event orange">2:20 PM</div>
+        <div class="slot"></div><div class="slot"></div><div class="slot"></div>
+        <div class="time-label">2:20 PM</div>
+
+        <div class="time-label">3:50 PM</div>
+        <div class="slot"></div>
+        <div class="slot-event pink">3:50 PM</div>
+        <div class="slot"></div><div class="slot"></div><div class="slot"></div><div class="slot"></div>
+        <div class="time-label">3:50 PM</div>
+    </div>
+  </div>
+
+    <script src="js.js"></script>
+</body>
+</html>

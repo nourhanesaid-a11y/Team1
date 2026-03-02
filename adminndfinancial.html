@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progres Dashboard - Douaa</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar collapsed" id="mySidebar">
+            <div class="logo">
+                <img src="logo.progress.jpg" alt="PROGRES Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="Timetable.html"><i class="fas fa-calendar-alt"></i> Timetable</a></li>
+                    <li><a href="assessment.html"><i class="fas fa-edit"></i> Assessment</a></li>
+                    <li><a href="academicmarks.html"><i class="fas fa-graduation-cap"></i> Academic Marks</a></li>
+                    <li><a href="groups.html"><i class="fas fa-users"></i> Group and section</a></li>
+                    <li><a href="debts.html"><i class="fas fa-calculator"></i> Debts</a></li>
+                    <li><a href="exams.html"><i class="fas fa-calendar-check"></i> Exam schedule</a></li>
+                    <li><a href="discharge.html"><i class="fas fa-file-alt"></i> Discharge</a></li>
+                    <li class="active"><a href="adminndfinancial.html"><i class="fas fa-university"></i> Administrative & Financial</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="main-content expanded" id="main">
+            <header class="top-nav">
+                <div class="left-section">
+                    <div class="menu-toggle" onclick="toggleSidebar()">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                    <div class="nav-links">
+                        <a href="#">About us</a>
+                        <a href="#">News</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+
+                <div class="profile-dropdown-container">
+                    <div class="user-profile">
+                        <img src="douaa.jpg" alt="Douaa">
+                        <div class="user-info">
+                            <span class="name">DOUAA SEFIRI</span>
+                            <span class="role">STUDENT</span>
+                        </div>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                     <div class="dropdown-menu">
+                        <a href="#"><i class="fas fa-user"></i> Profile</a>
+                        <a href="#"><i class="fas fa-id-card"></i> Your card</a>
+                        <a href="#"><i class="fas fa-language"></i> Language</a>
+                        <hr>
+                        <a href="#" class="logout"><i class="fas fa-sign-out-alt"></i> Log out</a>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+                <h1 class="page-title">Administrative & Financial</h1>
+
+                <div class="main-grid">
+                    <div class="left-column">
+                        <div class="card">
+                            <div class="card-header sky-blue">Scholarship Status</div>
+                            <div class="card-body">
+                                <p>Status: <span class="status-text">granted</span></p>
+                                <p>Last payment: January 2026</p>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header sky-blue">Academic Holidays</div>
+                            <div class="card-body">
+                                <p>Spring break: starts 20th march 2026</p>
+                                <p>Summer break: Starts 1st July 2026</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="right-column">
+                        <div class="card year-card">
+                            <div class="card-header pale-blue">
+                                <h3>Current year</h3>
+                                <div class="sub-text">L1 informatique</div>
+                            </div>
+                        </div>
+
+                        <div class="card debt-card">
+                            <div class="card-header sky-blue">Debt amount</div>
+                            <div class="card-body">
+                                <div class="amount">0.0000DZD</div>
+                                <p>All registration fees payed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div> </div> </div> </div>
+
+    <script src="js.js"></script>
+</body>
+</html>
